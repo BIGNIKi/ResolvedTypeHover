@@ -1,0 +1,14 @@
+<idea-plugin>
+    <id>io.github.bigniki.resolvedtypehover</id>
+    <name>Resolved Type Hover</name>
+    <vendor url="https://github.com/BIGNIKi">BIGNIKi</vendor>
+    <description>Show inferred Java return types in Quick Documentation at method call sites.</description>
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.java</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <platform.backend.documentation.psiTargetProvider order="first"
+            implementationClass="io.github.bigniki.hover.ResolvedDocumentation"/>
+        <platform.backend.documentation.linkHandler
+            implementation="io.github.bigniki.hover.ResolvedDocumentation"/>
+    </extensions>
+</idea-plugin>
